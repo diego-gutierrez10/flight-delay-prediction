@@ -1,0 +1,42 @@
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+*.icloud
+
+# Data files - Keep only essential ones
+*.csv
+!challenge_predictions_DIEGO.csv
+
+# Old notebook versions
+Proyecto_AAS.ipynb
+Proyecto_AAS 2.ipynb
+Proyecto_AAS 3.ipynb
+Proyecto_AAS 4.ipynb
+Proyecto_AAS 5.ipynb
+Proyecto_AAS 6.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Compressed files
+*.zip
+*.tar.gz
+*.rar
